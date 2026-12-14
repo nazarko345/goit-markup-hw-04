@@ -5,8 +5,22 @@
 
 .footer-container {
   display: flex;
+  flex-direction: row;
+  gap: 120px;
+}
+.footer-first-cont,
+.footer-second-cont {
+  display: flex;
   flex-direction: column;
   gap: 16px;
+}
+
+.footer-soc-title {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: #ffffff;
 }
 
 .footer-logo {

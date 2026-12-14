@@ -43,3 +43,14 @@
   letter-spacing: 0.02em;
   color: #434455;
 }
+
+.features-icon-wrapper {
+  border: 1px solid #8E8F99;
+  border-radius: 4px;
+  width: 264px;
+  height: 112px;
+  background-color: #f4f4fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
