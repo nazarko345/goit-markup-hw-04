@@ -6,13 +6,17 @@
 .footer-container {
   display: flex;
   flex-direction: row;
-  gap: 120px;
 }
+
 .footer-first-cont,
 .footer-second-cont {
   display: flex;
   flex-direction: column;
   gap: 16px;
+}
+
+.footer-second-cont {
+  margin-left: 120px;
 }
 
 .footer-soc-title {
@@ -43,4 +47,13 @@
   letter-spacing: 0.02em;
   color: #f4f4fd;
   max-width: 264px;
+}
+
+.footer-second-cont .team-social-list {
+  gap: 16px;
+}
+
+.footer-second-cont .team-social-link:hover,
+.footer-second-cont .team-social-link:focus {
+  background-color: #31d0aa;
 }
